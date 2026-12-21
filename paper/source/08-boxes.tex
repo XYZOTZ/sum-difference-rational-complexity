@@ -1,0 +1,43 @@
+\entry{8}{8\quad 取值集的增长}{8\quad Growth of polynomial images}
+
+\both{回到域 $F$。对 $j\ge1$，令}
+{Return to the field $F$. For $j\ge1$ let}
+\[
+ A_j=\left\{\sum_{|\alpha|\le j}c_\alpha\rr^\alpha:
+      c_\alpha\in\mathbb Z,\ |c_\alpha|\le2^j\right\}.
+\]
+\both{这里 $\alpha$ 为非负整数向量，$|\alpha|$ 是各坐标之和。每个集合都含有 0 和 1。由定义，对 $a\in R\setminus\{\infty\}$，}
+{Here $\alpha$ ranges over nonnegative integer vectors and $|\alpha|$ is the sum of the coordinates. Every set contains $0$ and $1$. By definition, for $a\in R\setminus\{\infty\}$,}
+\[
+              A_j\subseteq A_{j+1},\qquad A_j+aA_j\subseteq A_{j+1}.
+\]
+
+\step{次数加倍}{Doubling the degree.}
+\both{对 $l\ge\max(1,k)$，有}{For $l\ge\max(1,k)$ we claim}
+\[
+                  |A_{2l}|\le |A_l|^{2^{5k+1}}.\tag{16}
+\]
+\both{先设 $k\ge1$。取 $q=\lfloor l/k\rfloor\ge l/(2k)$。每个 $|\alpha|\le2l$ 的向量都可按坐标写作}
+{Suppose first that $k\ge1$. Set $q=\lfloor l/k\rfloor\ge l/(2k)$. For $|\alpha|\le2l$ divide each coordinate to write}
+\[
+        \alpha=q\beta+\gamma,\quad 0\le\gamma_i<q,\quad
+                  |\gamma|\le l,\quad |\beta|\le4k.
+\]
+\both{每个系数写为 $u+2^l v$，其中 $|u|,|v|\le2^l$。固定 $\beta$ 后对应各项之和在 $\rr^{q\beta}(A_l+2^l A_l)$ 内，至多有 $|A_l|^2$ 种取值。因 $\beta$ 至多有 $\binom{5k}k\le 2^{5k}$ 种，得到 (16)。当 $k=0$ 时直接分解常数即可。}
+{Write each coefficient as $u+2^lv$ with $|u|,|v|\le2^l$. For fixed $\beta$ the corresponding sum lies in $\rr^{q\beta}(A_l+2^lA_l)$, with at most $|A_l|^2$ values. There are at most $\binom{5k}k\le2^{5k}$ choices of $\beta$, proving (16). For $k=0$ just decompose the constant.}
+
+\step{选取一步}{Selecting a step.}
+\both{取整数 $8(k+1)\le D_0\le D$，令 $l=\lfloor(D_0-1)/2\rfloor\ge D_0/3$。把 $\log|A_{2l}|/\log|A_l|$ 写成相邻两项对数之比的连乘积，由 (16) 可选 $l\le j<2l$ 使}
+{For any integer $8(k+1)\le D_0\le D$ put $l=\lfloor(D_0-1)/2\rfloor\ge D_0/3$. Factoring the ratio of logarithms in (16) into successive ratios gives some $l\le j<2l$ with}
+\[
+        \frac{\log |A_{j+1}|}{\log |A_j|}
+                       \le \exp\big((5k+1)\log 2/l\big).
+\]
+\both{在 $A_j^2$ 上，$\pi_s$ 是单射。否则 $s=(x_1-x_2)/(y_2-y_1)$，分子分母都在 $A_{j+1}$ 中，与 $j+1<D_0$ 矛盾。已知方向各至多有 $|A_{j+1}|$ 种取值。取此集合或其上的均匀分布，得到}
+{On $A_j^2$ the projection $\pi_s$ is injective. A collision would give $s=(x_1-x_2)/(y_2-y_1)$ with both numerator and denominator in $A_{j+1}$, contradicting $j+1<D_0$. The known projections each have at most $|A_{j+1}|$ values. Taking the set or its uniform law gives}
+\[
+   \SD\ge\frac{2\log|A_j|}{\log|A_{j+1}|}
+            \ge2-\frac{2(5k+1)\log2}{l}\ge2-\frac{21(k+1)}{D_0}.
+\]
+\noindent\both{取 $D_0=D$ 或令 $D_0$ 趋于无穷即可。若 $D<8(k+1)$，(3) 右侧显然成立。}
+{Take $D_0=D$ or let $D_0$ tend to infinity. For $D<8(k+1)$ the right side of (3) is immediate.}

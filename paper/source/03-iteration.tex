@@ -1,0 +1,44 @@
+\entry{3}{3\quad 多轮独立求和}{3\quad Iterating independent sums}
+
+\both{记 $\cU=(U,C)$，其中 $U$ 在 $A$ 中取值，$C$ 是任意附加信息，二者都只取有限多个值。写 $h(\cU)=H(U\mid C)$。对 $\cY=(Z,S)$，约定}
+{A pair $\cU=(U,C)$ consists of an $A$-valued variable and side information, both finitely supported. Write $h(\cU)=H(U\mid C)$. With $\cY=(Z,S)$ we use the convention}
+\[
+             \cU+a\cY=(U+aZ,(C,S)),\qquad
+                  (U,C)\perp (Z,S).
+\]
+\both{即两对独立抽取，第一坐标按所给的映射相加，第二坐标全部保留。重复使用同一个输入时，我们另外写明随机量。}
+{Thus the pairs are drawn independently, their first coordinates are combined as indicated, and all side information is retained. We write the variables explicitly when reusing an input.}
+
+\both{取一张可含重复项的表 $B=(b_1,\ldots,b_m)$，由两两可交换的加法同态组成，$b_1=1$。定义}
+{Take a list $B=(b_1,\ldots,b_m)$ of commuting endomorphisms with $b_1=1$. Repetitions are allowed. Define}
+\[
+   \Phi(\cU)=H\left(\sum_{i=1}^m b_iU_i\,\middle|\, C_1,\ldots,C_m\right),
+      \qquad (U_i,C_i)\ \both{\text{为独立副本}}{\text{independent copies}}.
+\]
+\both{给出第一项以外的所有 $U_i$，即可从和恢复 $U_1$，故 $\Phi(\cU)\ge h(\cU)$。对给定的 $Z$，置}
+{Revealing all $U_i$ except $U_1$ lets us recover $U_1$ from the sum, so $\Phi(\cU)\ge h(\cU)$. For the given law of $Z$, set}
+\[
+          H_*=H(Z),\qquad E=\Phi((Z,0))-H_* .
+\]
+
+\step{引理 D}{Lemma D.}
+\both{任取正整数 $J$ 和 $\eps>0$。存在有限值的附加信息 $S$，使下列构造满足 (6)。令 $\cY=(Z,S)$，$h=h(\cY)$，并取}
+{For any integer $J\ge1$ and $\eps>0$ there exists finite side information $S$ for which the following construction satisfies (6). Put $\cY=(Z,S)$, $h=h(\cY)$ and}
+\[
+ \cT_j=\sum_{w\in\{1,\ldots,m\}^j} b_w\cY_w,\qquad
+ b_w=b_{w_1}\cdots b_{w_j}.
+\]
+\both{每个有序下标串都使用独立的一对。空串对应恒等映射。则}
+{Every word uses its own independent pair. The empty word acts by the identity. Then}
+\[
+     \boxed{\displaystyle H_*-h\le J(E+\eps),\qquad
+             h(\cT_J)-h\le2J(E+m^J\eps).}\tag{6}
+\]
+
+\step{附加信息的选择}{Choice of side information.}
+\both{置 $K=1+1/J$。在所有第一坐标分布与 $Z$ 相同的对上，取使 $\Phi-Kh$ 距下确界不超过 $\eps$ 的 $\cY$。下确界至少为 $-(K-1)H_*$。与 $(Z,0)$ 比较得}
+{Set $K=1+1/J$. Among pairs with first marginal equal to the law of $Z$, choose $\cY$ within $\eps$ of the infimum of $\Phi-Kh$. The infimum is at least $-(K-1)H_*$. Comparing with $(Z,0)$ gives}
+\[
+     0\le\Phi(\cY)-h\le E+\eps-(K-1)(H_*-h).\tag{7}
+\]
+\noindent\both{这给出 (6) 的第一式。}{This proves the first part of (6).}

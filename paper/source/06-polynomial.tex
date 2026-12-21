@@ -1,0 +1,39 @@
+\entry{6}{6\quad 多项式的代价}{6\quad The cost of a polynomial}
+
+\step{引理 C 的证明}{Proof of Lemma C.}
+\both{对引理 D 选取下表，$m=2k+3$。}
+{Apply Lemma D with the following list of length $m=2k+3$,}
+\[
+              B=(1,\underbrace{-1,\ldots,-1}_{k+2},
+                                           -r_1,\ldots,-r_k).
+\]
+\both{则 $E\le E_0$。从 $Z_1$ 开始，每加一项 $-aZ_i$，熵的增加量等于新总和与 $Z_i$ 的互信息。与只用 $Z_1-aZ_i$ 相比，其他独立加数不会增加互信息，故增加量至多为 $g(a)$。}
+{Then $E\le E_0$. Starting with $Z_1$, each term $-aZ_i$ increases entropy by the mutual information between the new sum and $Z_i$. This is at most $g(a)$, since the new sum is $Z_1-aZ_i$ plus independent noise.}
+
+\partnote{给每个单项式安排独立副本}{Assigning independent copies to each monomial}
+\both{多项式为零时 (5) 显然。否则按整系数的绝对值重复带符号的单项式，写 $-P=\sum_{i=1}^L\alpha_i$。每个单项式都能由 $D$ 个位置、每个位置选 $1,r_1,\ldots,r_k$ 之一来表示。因此}
+{The zero polynomial is immediate. Otherwise expand $-P=\sum_{i=1}^L\alpha_i$ into signed monomials with repetition according to absolute integer coefficients. Each monomial has a word of length $D$ over $1,r_1,\ldots,r_k$. Thus}
+\[
+               1\le L\le 2^D(k+1)^D,\qquad J=5D+1 .
+\]
+\both{在 $B$ 的长度 $J$ 的串中，每个带符号的单项式和恒等映射都有至少 $(k+2)^{4D}$ 个代表。先用 $D$ 个位置写出单项式，再用一个位置调整符号。其余 $4D$ 个位置独立选取任意一份 $-1$。由 $(k+2)^2\ge4(k+1)$，}
+{Every signed monomial and the identity occur at least $(k+2)^{4D}$ times among length $J$ words over $B$. Use $D$ positions for the monomial, one for its sign correction and the remaining $4D$ positions for arbitrary copies of $-1$. Since $(k+2)^2\ge4(k+1)$,}
+\[
+              (k+2)^{4D}\ge 4(2(k+1))^{2D}\ge L^2+L+1.
+\]
+\both{即使所有映射相同，位置也足够用于引理 E。}
+{There are enough positions for Lemma E even if all the maps coincide.}
+
+\partnote{去掉条件}{Removing the conditioning}
+\both{对任意 $\eps>0$，取引理 D 中的 $S$。由引理 E，记 $u=h(\cT_J)-h$，有}
+{For any $\eps>0$ take $S$ from Lemma D. By Lemma E, with $u=h(\cT_J)-h$,}
+\[
+               H(Z_0-PZ'\mid S_0,S')\le h+2u.
+\]
+\both{去掉条件至多增加 $I((Z_0,Z');(S_0,S'))=2(H_*-h)$。结合 (6)，}
+{Dropping the conditions costs at most $I((Z_0,Z');(S_0,S'))=2(H_*-h)$. By (6),}
+\[
+             g(P)\le H_*-h+2u\le J(E+\eps)+4J(E+m^J\eps).
+\]
+\noindent\both{固定 $k,D$，令 $\eps$ 趋于零。左边与 $S$ 无关，$J\le 6D$，得到 (5)。}
+{Let $\eps$ tend to zero with $k,D$ fixed. The left side is fixed and $J\le6D$, giving (5).}

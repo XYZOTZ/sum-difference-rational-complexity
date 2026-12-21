@@ -1,0 +1,41 @@
+\entry{5}{5\quad 同一个输入出现许多次}{5\quad Reusing one input many times}
+
+\step{引理 E}{Lemma E.}
+\both{设 $\cT$ 是 $\cY=(Z,S)$ 的独立副本分别经过加法同态后相加所得的对，$h=H(Z\mid S)$，$u=h(\cT)-h$。设表中有 $L+1$ 个恒等映射，另有 $L$ 组各 $L$ 项，第 $i$ 组全为 $\alpha_i$，$L\ge1$。令 $B_*=\sum_{i=1}^L\alpha_i$。则两对新副本满足}
+{Let $\cT$ be an endomorphism sum of independent copies of $\cY=(Z,S)$, with $h=H(Z\mid S)$ and $u=h(\cT)-h$. Suppose the list contains $L+1$ identities and, separately, $L$ blocks of $L$ terms each, the $i$th block all equal to $\alpha_i$, with $L\ge1$. For $B_*=\sum_{i=1}^L\alpha_i$ and two independent copies,}
+\[
+             H(Z_0+B_*Z'\mid S_0,S')\le h+2u .\tag{11}
+\]
+
+\step{证明}{Proof.}
+\both{令 $h_t=H(Z_1+\cdots+Z_t\mid S_1,\ldots,S_t)$。各个带下标或撇号的对均为独立副本。用 $I$ 表示条件互信息。}
+{Put $h_t=H(Z_1+\cdots+Z_t\mid S_1,\ldots,S_t)$, using independent copies for all distinct labels. Denote conditional mutual information by $I$.}
+\[
+ h_{t+1}-h_t=I(Z';Z'+Z_1+\cdots+Z_t\mid S',S_1,\ldots,S_t).
+\]
+\both{这里恒等式来自已知 $Z'$ 后，剩下的熵恰为 $h_t$。右边随 $t$ 增加不会变大。先把独立的 $S_{t+1}$ 加入条件，再给观察量加上条件独立的 $Z_{t+1}$。由数据处理不等式，信息量至多不变。给出 $L+1$ 个恒等映射以外的全部输入得 $h_{L+1}\le h+u$，故}
+{The identity holds because revealing $Z'$ leaves entropy $h_t$. These increments decrease weakly. First condition also on the independent $S_{t+1}$, then add conditionally independent noise $Z_{t+1}$ to the observation and use data processing. Revealing every input except those at $L+1$ identities gives $h_{L+1}\le h+u$, so}
+\[
+                  L(h_{L+1}-h_L)\le h_{L+1}-h\le u .\tag{12}
+\]
+\both{取一项恒等映射以及指定的各组。另取新的一对 $(Z',S')$。写}
+{Use one identity and the indicated blocks, with a fresh pair $(Z',S')$. Write}
+\[
+ W_i=\alpha_i\sum_{j=1}^L Z_{ij},\quad
+ W=Z_0+\sum_i W_i,\quad V_i=W_i+\alpha_iZ',\quad
+ \cC=(S_0,S',(S_{ij})_{ij}).
+\]
+\both{同一个 $Z'$ 出现在每组中。给出 $\cC,Z'$ 后，$Z_0,V_1,\ldots,V_L$ 彼此独立。因此}
+{The same $Z'$ occurs in every block. Given $\cC,Z'$, the outputs $Z_0,V_1,\ldots,V_L$ are independent. Hence}
+\[
+ \begin{aligned}
+  I(Z';W+B_*Z'\mid\cC)
+   &\le I(Z';Z_0,V_1,\ldots,V_L\mid\cC)\\
+   &\le\sum_i I(Z';V_i\mid\cC)\le L(h_{L+1}-h_L)\le u .
+ \end{aligned}\tag{13}
+\]
+\both{第二步在给定 $\cC$ 时用联合熵不超过各熵之和，在另给定 $Z'$ 后则取等号。第三步在 $\alpha_i$ 上用数据处理不等式。由 $H(W\mid\cC)\le h+u$，得 $H(W+B_*Z'\mid\cC)\le h+2u$。再给出所有 $Z_{ij}$，即得 (11)。}
+{For the second step use subadditivity given $\cC$, with equality after also conditioning on $Z'$. The third uses data processing under $\alpha_i$. Since $H(W\mid\cC)\le h+u$, we get $H(W+B_*Z'\mid\cC)\le h+2u$. Conditioning further on all $Z_{ij}$ gives (11).}
+
+\both{在这个论证里，等式 $W+B_*Z'=Z_0+\sum_i V_i$ 将各组联在一起。各组一共使用 $L^2$ 个独立副本，同时向每一组提供同一个 $Z'$。}
+{The identity $W+B_*Z'=Z_0+\sum_i V_i$ ties the blocks together. Their $L^2$ independent copies are separate from the single $Z'$ shared by every block.}

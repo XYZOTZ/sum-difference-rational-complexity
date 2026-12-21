@@ -1,0 +1,47 @@
+\entry{9}{9\quad 方向个数的影响}{9\quad Dependence on the number of slopes}
+
+\both{固定正整数 $k,D$，只考虑有理数域上满足 (2) 且最小复杂度恰为 $D$ 的配置。两种指数分别满足}
+{Fix positive integers $k,D$ and restrict to rational configurations with minimum complexity exactly $D$. For either exponent,}
+\[
+    \boxed{\displaystyle \frac1{5+360(k+1)D}
+        \le\inf_{R,s}\big(2-\SD(R;s)\big)\le\frac2{kD+1}.}\tag{17}
+\]
+\both{左侧由 (3) 得到。为证明右侧，让正整数 $T$ 趋于无穷，置}
+{The left inequality follows from (3). For the right inequality let the positive integer $T$ tend to infinity and put}
+\[
+ \begin{gathered}
+ p_i=1+2i\, k!\,T,\qquad r_i=1/p_i,\qquad 1\le i\le k,\\
+ s=2\sum_{i=1}^k r_i^D,\qquad M=\left(\prod_{i=1}^k p_i\right)^D .
+ \end{gathered}
+\]
+
+\partnote{检查最小复杂度}{Checking minimality}
+\both{各个 $p_i$ 是奇数且两两互素。因为 $p_i$ 与 $2k!T$ 互素，而 $i\ne j$ 时 $i-j$ 的每个素因子都整除 $k!$。对每个 $i$，}
+{The $p_i$ are odd and pairwise coprime. Indeed, $p_i$ is coprime to $2k!T$ and every prime factor of $i-j$ for $i\ne j$ divides $k!$. For every $i$,}
+\[
+                   Ms\equiv 2\prod_{j\ne i}p_j^D\pmod{p_i}.
+\]
+\both{因此 $s$ 的既约分母恰为 $M$。它不同于任何已知方向，这也包含 $k=D=1$ 时的 $s=2r_1$。}
+{Thus the reduced denominator of $s$ is exactly $M$. This separates it from all known slopes, with the case $k=D=1$ following directly from $s=2r_1$.}
+
+\both{给出的表示复杂度至多为 $D$。若有复杂度至多为 $D-1$ 的表示，以 $M_0=(\prod p_i)^{D-1}$ 同乘分子和分母，所得两数均为整数。因 $0<r_i<1$，所得分母非零且绝对值至多为}
+{The displayed representation costs at most $D$. If one of complexity at most $D-1$ existed, multiplying both numerator and denominator by $M_0=(\prod p_i)^{D-1}$ would make them integers. Since $0<r_i<1$, the resulting denominator is nonzero and has absolute value at most}
+\[
+                  2^{D-1}\binom{k+D-1}{k}M_0<M
+\]
+\noindent\both{其中取 $T$ 充分大。与既约分母矛盾。}
+{for large $T$, contradicting the reduced denominator.}
+
+\partnote{投影计数}{Counting the projections}
+\both{取 $G=\{1,\ldots,M\}^2$。因分母为 $M$，新投影是单射。已知投影的值各至多有 $(1+\max_i p_i)M$ 种。故两种指数均满足}
+{Take $G=\{1,\ldots,M\}^2$. The denominator $M$ makes the new projection injective. Known projections have at most $(1+\max_i p_i)M$ values each. For both exponents,}
+\[
+       \SD\ge\frac{2\log M}{\log M+\log(1+\max_i p_i)}
+                      \ \longrightarrow\ \frac{2kD}{kD+1}.
+\]
+\noindent\both{这就证明了 (17)，也完成了定理 A 的证明。}
+{This proves (17) and completes the proof of Theorem A.}
+
+\step{例子}{Example.}
+\both{取 $k=D=2$，$T=1$。则 $p_1=5,\ p_2=9$，$s=212/2025$。复杂度为 1 时既约分母至多为 $270$，所以这个例子的复杂度确为 2。}
+{For $k=D=2$ and $T=1$ one gets $p_1=5$, $p_2=9$ and $s=212/2025$. Complexity one would force a reduced denominator at most $270$, so the complexity is exactly two.}

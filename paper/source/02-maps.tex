@@ -1,0 +1,40 @@
+\entry{2}{2\quad 可交换的映射}{2\quad Commuting maps}
+
+\both{我们直接证明 (3) 的左侧不等式的一个推广。设 $A$ 是用加法表示的交换群，$r_1,\ldots,r_k$ 是 $A$ 到自身的加法同态，复合次序可以交换。常数 1 表示恒等映射。给定满足 (2) 中次数和系数限制的多项式，用 $P,Q$ 同时表示它们在 $\rr$ 处的取值。允许两个映射都不可逆。}
+{We prove the left inequality of (3) in greater generality. Let $A$ be an abelian group written additively and let $r_1,\ldots,r_k$ be pairwise commuting endomorphisms. The constant $1$ denotes the identity. Given polynomials with the degree and coefficient bounds of (2), we also write $P,Q$ for their evaluations at $\rr$. Both maps may be singular.}
+
+\step{定理 B}{Theorem B.}
+\both{对任意一对取有限多个值的 $A$ 值随机量 $X,Y$，记}
+{For any pair of finitely supported $A$-valued random variables $X,Y$, put}
+\[
+ N=\max\{H(X),H(Y),H(X+Y), H(X+r_iY)\ (1\le i\le k)\}.
+\]
+\both{则有}{Then}
+\[
+       \boxed{\displaystyle H(QX+PY)\le
+         \left(2-\frac1{5+360(k+1)D}\right)N.}\tag{4}
+\]
+\both{当 $A$ 是域的加法群且 $Q$ 是非零标量，除以 $Q$ 不改变熵。若要从熵上界得到点集上界，从目标的每种取值中各选一个原像，再在所选点中均匀抽取。}
+{For the additive group of a field and a nonzero scalar $Q$, division by $Q$ preserves entropy. To pass from entropy to cardinalities, choose one preimage of each target value and use the uniform distribution on those representatives.}
+
+\step{矩阵例子}{A matrix example.}
+\both{在两个向量空间的直和上，令 $r_1$ 保留第一坐标并将第二坐标置零。取 $Q=r_1,\ P=1-r_1$。此时 $QX+PY$ 由 $X$ 的第一坐标与 $Y$ 的第二坐标构成。(4) 在 $k=D=1$ 时直接适用。}
+{On a direct sum of two nonzero vector spaces, let $r_1$ project onto the first summand and take $Q=r_1$, $P=1-r_1$. Now $QX+PY$ takes its first component from $X$ and its second from $Y$. Equation (4) applies with $k=D=1$.}
+
+\partnote{独立副本的估计}{The estimate for independent copies}
+\both{对有限值随机量 $Z$ 和它的独立副本 $Z'$，定义}
+{For finitely supported $Z$ and an independent copy $Z'$, set}
+\[
+ g(a)=H(Z-aZ')-H(Z),\qquad
+ E_0=(k+2)g(1)+\sum_{i=1}^k g(r_i).
+\]
+\step{引理 C}{Lemma C.}
+\both{对任意满足上述限制的多项式，}{For every such polynomial,}
+\[
+                      g(P)\le30D E_0 .\tag{5}
+\]
+\both{直接分项估计会引入多项式的项数。\topage{3} 和 \topage{4} 选取附加信息，使很多独立副本相加时熵增长缓慢。\topage{5} 给多项式的每一项分配一组独立副本，再让各组观察同一个新输入。\topage{6} 完成引理 C。\topage{7} 把它用于 $Y$ 给定 $X$ 时的每个条件分布，证明定理 B。}
+{Termwise estimates can cost a factor comparable to the number of terms. Sections 3 and 4 choose auxiliary information so that sums of many independent copies have slow entropy growth. Section 5 allocates a separate block to each term and lets all the blocks observe the same new input. Section 6 proves Lemma C. Section 7 applies it to the conditional laws of $Y$ given $X$ to prove Theorem B.}
+
+\both{反向估计见\topage{8}，方向个数改变时的例子见\topage{9}。}
+{Section 8 proves the reverse estimate. Section 9 treats the dependence on $k$.}

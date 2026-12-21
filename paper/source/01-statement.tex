@@ -1,0 +1,51 @@
+\renewcommand{\pagenum}{1}
+\hypertarget{\anchorbase-1}{}
+\pdfbookmark[1]{\both{1 主要结果}{1 Main result}}{sect-\anchorbase-1}
+\begin{center}
+{\LARGE\bfseries\color{ink}\both{固定方向个数时和差指数的精确量级}
+ {The sharp order of the sum-difference gap\\[4pt]for boundedly many slopes}}\par
+\medskip
+{\sffamily\small\color{muted}Astra\qquad\both{2026 年 12 月 17 日\qquad 研究稿}{17 December 2026\qquad Research manuscript}}
+\end{center}
+
+\noindent\both{固定方向个数，设 $D$ 是 Tao 在文献 [1] 中定义的有理复杂度。我们证明和差指数与 2 的距离具有量级 $1/D$，从而给出该文第 5 页开头猜想的一个证明。主要步骤是控制同一个随机量在多项式中出现许多次的代价。}
+{For a fixed number of slopes, we show that the gap between the sum-difference exponent and $2$ has order $1/D$ in the original rational complexity $D$ of Tao [1]. This proves the conjecture at the top of page 5 of [1]. The main step controls the cost of using one random input many times in a polynomial.}
+
+\partnote{1\quad 主要结果}{1\quad Main result}
+\both{取任意域 $F$，记 $\pi_a(x,y)=x+ay$，$\pi_\infty(x,y)=y$。设}
+{Over any field $F$ put $\pi_a(x,y)=x+ay$ and $\pi_\infty(x,y)=y$. Let}
+\[
+ R=\{0,1,\infty,r_1,\ldots,r_k\},\qquad |R|=k+3,\qquad s\in F\setminus R .
+\]
+\both{分别用 $\SD_H$ 和 $\SD_{\#}$ 表示使下列两个不等式成立的最小指数 $c$。}
+{Write $\SD_H$ and $\SD_{\#}$ for the least exponents $c$ in the respective inequalities}
+\[
+ \begin{aligned}
+ H(X+sY)&\le c\max_{a\in R}H(\pi_a(X,Y)),\\
+ |\pi_s(G)|&\le\left(\max_{a\in R}|\pi_a(G)|\right)^c .
+ \end{aligned}\tag{1}
+\]
+\both{这里 $X,Y$ 是任意有限值随机量，允许相关，$H$ 是 Shannon 熵。$G$ 取遍 $F^2$ 的非空有限子集。写 $\rr=(r_1,\ldots,r_k)$。令 $D$ 为满足下式的最小正整数，无表示时取 $D=\infty$。}
+{Here $X,Y$ are arbitrary, possibly dependent, finitely supported $F$-valued random variables, $H$ is Shannon entropy and $G$ ranges over nonempty finite subsets of $F^2$. Put $\rr=(r_1,\ldots,r_k)$. Let $D$ be the least positive integer admitting}
+\[
+ \begin{gathered}
+ s=P(\rr)/Q(\rr),\quad Q(\rr)\ne0,\quad P,Q\in\mathbb Z[T_1,\ldots,T_k],\\
+ \deg P,\deg Q\le D,\qquad
+            |P_\alpha|,|Q_\alpha|\le 2^D\quad(\forall\alpha).
+ \end{gathered}\tag{2}
+\]
+\both{次数为总次数。系数在映入 $F$ 前计大小。}
+{Take $D=\infty$ if there is no representation. Degrees are total and coefficient bounds are imposed before mapping to $F$.}
+
+\step{定理 A}{Theorem A.}
+\both{两种指数都满足}{For either exponent we have}
+\[
+ \boxed{\displaystyle \frac1{5+360(k+1)D}
+        \ \le\ 2-\SD(R;s)\ \le\ \frac{21(k+1)}{D}.}\tag{3}
+\]
+\noindent\both{若 $D=\infty$，两边都读作零。对 $k,D\ge1$，固定这两个参数，在所有有理数配置上取差值的下确界，其量级为 $1/(kD)$，常数为绝对常数。}
+{Both bounds mean zero for $D=\infty$. For $k,D\ge1$ the infimum of the gap over rational configurations with those parameters is of order $1/(kD)$ with absolute constants.}
+
+\partnote{一个特例}{A special case}
+\both{只给出 $0,1,\infty$ 三个方向，若 $s=u/v$ 为既约分数，则 $D$ 是使 $|u|,|v|\le 2^D$ 的最小正整数。此时 (3) 给出已知的量级，指数与 2 的差和 $1/\log\max(|u|,|v|)$ 同阶。}
+{With only $0,1,\infty$ given, let $s=u/v$ in lowest terms. Then $D$ is the least positive integer with $|u|,|v|\le 2^D$. In this case (3) recovers the known inverse logarithmic order of the gap in terms of $\max(|u|,|v|)$.}

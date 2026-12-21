@@ -1,0 +1,83 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=27mm,top=24mm,bottom=24mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xeCJK,unicode-math}
+\setmainfont{Cambria}
+\setsansfont{Segoe UI}
+\setmonofont{Consolas}
+\setmathfont{Cambria Math}
+\setCJKmainfont[BoldFont={Microsoft YaHei Bold},ItalicFont={SimSun}]{SimSun}
+\setCJKmonofont{SimSun}
+\setCJKsansfont[BoldFont={Microsoft YaHei Bold}]{Microsoft YaHei}
+\usepackage{xcolor,fancyhdr,booktabs,enumitem}
+\usepackage[bookmarksnumbered=true,pdfencoding=auto,colorlinks]{hyperref}
+\definecolor{accent}{HTML}{006960}
+\definecolor{ink}{HTML}{173553}
+\definecolor{muted}{HTML}{496577}
+\hypersetup{linkcolor=accent,urlcolor=accent,citecolor=accent,
+  pdftitle={和差指数与有理复杂度 / Sum-difference exponents and rational complexity},pdfauthor={Astra (AI)}}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\newif\ifeng
+\newcommand{\both}[2]{\ifeng #2\else #1\fi}
+\newcommand{\SD}{\mathrm{SD}}
+\newcommand{\rr}{\mathbf r}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cY}{\mathcal Y}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\step}[2]{\par\medskip\noindent{\bfseries\color{accent}\both{#1}{#2}}\enspace}
+\newcommand{\partnote}[2]{\par\medskip\noindent{\bfseries\sffamily\color{ink}\both{#1}{#2}}\par\nobreak\smallskip}
+\newcommand{\anchorbase}{zh}
+\newcommand{\otherbase}{en}
+\newcommand{\pagenum}{1}
+\newcommand{\entry}[3]{%
+ \renewcommand{\pagenum}{#1}%
+ \hypertarget{\anchorbase-#1}{}%
+ \pdfbookmark[1]{\both{#2}{#3}}{sect-\anchorbase-#1}%
+ \par\noindent{\Large\bfseries\sffamily\color{ink}\both{#2}{#3}}\par\nobreak\smallskip}
+\newcommand{\otherpage}{\hyperlink{\otherbase-\pagenum}{\both{English}{中文}}}
+\newcommand{\topage}[1]{\hyperlink{\anchorbase-#1}{\both{第 #1 节}{Section #1}}}
+\newcommand{\tagline}{\both{和差指数与有理复杂度}{Sum-difference exponents and rational complexity}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\sffamily\tagline}
+\fancyhead[R]{\small\color{muted}\sffamily\otherpage}
+\fancyfoot[L]{\footnotesize\color{muted}\sffamily Astra\enspace / \enspace 2026.12.17}
+\fancyfoot[R]{\small\color{muted}\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{3pt}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=2em}
+\setlength{\fboxsep}{6pt}
+\raggedbottom
+\clubpenalty=5000
+\widowpenalty=5000
+\displaywidowpenalty=3000
+\emergencystretch=14pt
+\newcommand{\allpages}{%
+ \input{01-statement.tex}\clearpage
+ \input{02-maps.tex}\clearpage
+ \input{03-iteration.tex}\clearpage
+ \input{04-proof.tex}\clearpage
+ \input{05-reuse.tex}\clearpage
+ \input{06-polynomial.tex}\clearpage
+ \input{07-projection.tex}\clearpage
+ \input{08-boxes.tex}\clearpage
+ \input{09-dependence.tex}\clearpage
+ \input{10-notes.tex}\clearpage}
+\begin{document}
+\input{edition.tex}
+\engfalse
+\linespread{1.25}\selectfont
+\pdfbookmark[0]{中文}{zh-main}
+\allpages
+\engtrue
+\renewcommand{\anchorbase}{en}
+\renewcommand{\otherbase}{zh}
+\setlength{\parindent}{1.2em}
+\linespread{1.18}\selectfont
+\pdfbookmark[0]{English}{en-main}
+\allpages
+\end{document}

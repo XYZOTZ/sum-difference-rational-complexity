@@ -1,0 +1,36 @@
+\entry{10}{10\quad 背景与复算}{10\quad Context and finite checks}
+
+\both{文献 [1] 的定理 1.3 对 $k=0$ 给出了 $1/D$ 的量级。一般情形下，该文对差值给出的下界为 $c_k/D^{k+1}$，上界为 $C_k\log(2+D)/D$。(3) 在原定义下给出同阶的两边估计。这里研究固定方向个数、指数接近 2 的情形。算术挂谷猜想关心能否借助更多方向使指数接近 1，相关表述见 [2]。}
+{Theorem 1.3 of [1] gives order $1/D$ when $k=0$. For general $k$ its bounds on the gap are $c_k/D^{k+1}$ and $C_k\log(2+D)/D$. Equation (3) gives matching orders under the original definition. This regime concerns fixed slope count and exponents near $2$. The arithmetic Kakeya conjecture concerns approaching $1$ by using many slopes, as in [2].}
+
+\both{文献 [3] 介绍加法问题中的熵方法，文献 [4] 的引理 A.3 处理整数倍。上面的证明只用熵的链式法则、条件熵不增及其推论。特别是 (13) 中只有同时给定附加信息和公共输入后才使用各组独立性。}
+{For entropy methods in additive problems see [3], and for integer dilates see Lemma A.3 of [4]. The argument above uses the chain rule, reduction of entropy by conditioning and their consequences. In (13) independence across the outputs is invoked only after conditioning on both the side information and the common input.}
+
+\partnote{有理数概率的精确复算}{Exact checks for rational probabilities}
+\both{令 $\Pr(U=u,C=c)=n_{uc}/M$，$n_c=\sum_u n_{uc}$。仅对正计数取积，有}
+{For $\Pr(U=u,C=c)=n_{uc}/M$ and $n_c=\sum_u n_{uc}$, taking products over positive counts gives}
+\[
+             \exp\big(MH(U\mid C)\big)
+                     =\frac{\prod_c n_c^{n_c}}{\prod_{u,c} n_{uc}^{n_{uc}}}.
+\]
+\both{附带的两个程序用此式将熵不等式化为整数比较。包括 576 组附加信息分布的比较、200 组重复输入和 10\,220 组坐标抽样。另对二元域上可交换的二阶矩阵进行 352 次核对，其中 136 次两个矩阵均不可逆。这些是对证明中有限实例的检查。}
+{The two accompanying programs use this identity for integer comparisons. Checks include 576 cases of conditioning, 200 repeated inputs and 10,220 projection instances. There are also 352 checks with commuting two-by-two matrices over the field of two elements, including 136 pairs of singular matrices. These checks address finite instances of the proof.}
+
+\both{可在源码目录中运行 \texttt{rational\_complexity.py} 与 \texttt{commuting\_maps.py}。前者包含各项比较的公分母和重复抽样，后者遍历全部 $2\times2$ 二元矩阵，保留可交换的有序对。}
+{Run \texttt{rational\_complexity.py} and \texttt{commuting\_maps.py} in the source directory. The first computes common denominators and repeated samples. The second enumerates all binary $2\times2$ matrices and retains commuting ordered pairs.}
+
+\partnote{参考文献}{References}
+{\small\raggedright
+\noindent [1] T. Tao.
+\href{https://arxiv.org/pdf/2511.15135\#page=3}{\both{有界个数方向的和差指数与有理复杂度}{Sum-difference exponents for boundedly many slopes, and rational complexity}}.
+arXiv:2511.15135v1, \both{定义 1.1、定理 1.3 及}{Definition 1.1, Theorem 1.3 and} \href{https://arxiv.org/pdf/2511.15135\#page=5}{\both{第 5 页开头}{page 5}}.\par
+\noindent [2] B. Green, I. Z. Ruzsa.
+\href{https://arxiv.org/abs/1712.02108}{\both{关于 Katz 与 Tao 的算术挂谷猜想}{On the arithmetic Kakeya conjecture of Katz and Tao}}.
+arXiv:1712.02108.\par
+\noindent [3] T. Tao.
+\href{https://arxiv.org/abs/0906.4387}{\both{Shannon 熵的和集与逆和集理论}{Sumset and inverse sumset theory for Shannon entropy}}.
+arXiv:0906.4387.\par
+\noindent [4] W. T. Gowers, B. Green, F. Manners, T. Tao.
+\href{https://arxiv.org/abs/2404.02244}{\both{有限指数交换群中的 Marton 猜想}{Marton's conjecture in abelian groups with bounded torsion}}.
+\both{\par\noindent\hspace{1.45em}}{}arXiv:2404.02244.\par
+}

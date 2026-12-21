@@ -1,0 +1,46 @@
+\entry{7}{7\quad 两个坐标相关时}{7\quad Dependent coordinates}
+
+\step{定理 B 的证明}{Proof of Theorem B.}
+\both{置 $d=2N-H(QX+PY)$。有}
+{Set $d=2N-H(QX+PY)$. Then}
+\[
+        H(X,Y)\ge 2N-d,\quad I(X;Y)\le d,\quad
+                   H(Y\mid X),H(X\mid Y)\ge N-d.
+\]
+\both{给定 $X,Y$ 后，另按 $Y\mid X$ 的分布抽取 $V,W$，按 $X\mid Y$ 的分布抽取 $X'$，三次抽取条件独立。对 $a=1,r_1,\ldots,r_k$，$X+V$ 和 $X+aW$ 各自的熵至多为 $N$。由}
+{Given $X,Y$, make three conditionally independent draws, $V,W$ from the law of $Y$ given $X$, and $X'$ from the law of $X$ given $Y$. For $a=1,r_1,\ldots,r_k$, each of $X+V,X+aW$ has entropy at most $N$. Since}
+\[
+ H(X\mid V,W)\ge 2H(X,Y)-H(X)-H(V)-H(W)\ge N-2d ,
+\]
+\both{可知两者之差的熵至多为 $N+2d$。事实上，即使给出 $V,W$，两者仍能确定 $X$。再用 $H(Y\mid X)\ge N-d$，得}
+{their difference has entropy at most $N+2d$. Indeed, even given $V,W$ the pair still determines $X$. Since $H(Y\mid X)\ge N-d$,}
+\[
+                    H(V-aW\mid X)-H(Y\mid X)\le 3d .\tag{14}
+\]
+
+\both{取独立同分布的 $U_1,U_2,U_3$。两项 $U_1-PU_3,U_1-QU_2$ 的差为 $QU_2-PU_3$，给出 $U_2,U_3$ 后两项仍有 $H(U_1)$ 的联合熵。因此}
+{For independent copies $U_1,U_2,U_3$, the pair $U_1-PU_3,U_1-QU_2$ determines $QU_2-PU_3$ and still has entropy $H(U_1)$ given $U_2,U_3$. Thus}
+\[
+     H(QU_2-PU_3)-H(U_1)\le g(P)+g(Q)\le60D E_0 .
+\]
+\both{给定 $X=x$ 后，$V,Y$ 是按同一条件分布独立抽取的。用上式再取平均。此时每个 $g(a)$ 的平均值由 (14) 控制，故}
+{Given $X=x$, the variables $V,Y$ are independent with the same conditional law. Apply this estimate and average. Each averaged $g(a)$ in $E_0$ is bounded by (14), giving}
+\[
+         H(QV-PY\mid X)-H(Y\mid X)\le360D(k+1)d.\tag{15}
+\]
+
+\both{现在 $X'+Y,X+Y,X+V$ 各自的熵至多为 $N$，并能算出 $X'+V$。已知 $X',V$ 时还能恢复 $X,Y$，故由 $H(X,Y,X',V)\ge4N-3d$，}
+{Each of $X'+Y,X+Y,X+V$ has entropy at most $N$. Together they determine $X'+V$ and, given $X',V$, recover $X,Y$. Since $H(X,Y,X',V)\ge4N-3d$,}
+\[
+                 H(X'+V)\le3N-H(X,Y\mid X',V)\le N+3d.
+\]
+\both{从 $X'+V,QV-PY$ 能算出 $QX'+PY$，给出 $X,X',Y$ 后还可恢复 $V$。由 $I(X;X',Y)=I(X;Y)\le d$ 和 (15)，}
+{The pair $X'+V,QV-PY$ gives $QX'+PY$ and still recovers $V$ given $X,X',Y$. Using $I(X;X',Y)=I(X;Y)\le d$ and (15),}
+\[
+ \begin{aligned}
+    2N-2d&\le H(QX'+PY\mid X)\\
+          &\le H(X'+V)+H(QV-PY\mid X)-H(Y\mid X)\\
+          &\le N+3d+360D(k+1)d .
+ \end{aligned}
+\]
+\noindent\both{第一步还用到 $(X',Y)$ 与 $(X,Y)$ 同分布。整理得到 (4)。}{The first step also uses that $(X',Y)$ and $(X,Y)$ have the same law. Rearranging gives (4).}

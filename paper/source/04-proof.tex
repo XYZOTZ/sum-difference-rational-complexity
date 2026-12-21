@@ -1,0 +1,46 @@
+\entry{4}{4\quad 每次多加一个副本}{4\quad Adding one copy at a time}
+
+\both{取与 $\cY=(Z,S)$ 独立的 $\cU=(U,C)$，以及与各 $b_i$ 可交换的加法同态 $a$。考虑附加了更多信息的随机量}
+{Take $\cU=(U,C)$ independent of $\cY=(Z,S)$, and an endomorphism $a$ commuting with every $b_i$. Refine the side information by setting}
+\[
+                  \cY^*=(Z,(S,C,U+aZ)).
+\]
+\both{第一坐标的分布不变，所以}
+{The first marginal is unchanged, whence}
+\[
+            \Phi(\cY)-\Phi(\cY^*)\le K(h-h(\cY^*))+\eps .\tag{8}
+\]
+
+\partnote{总和与各项给出的信息}{Observing the total and observing the terms}
+\both{取 $m$ 个独立副本，写}
+{Take $m$ independent copies and write}
+\[
+        M=\sum_i b_iU_i,\qquad V=\sum_i b_i Z_i,\qquad
+                          \cC=((C_i,S_i))_{i=1}^m .
+\]
+\both{交换性保证 $\sum_i b_i(U_i+aZ_i)=M+aV$。从 $(M+aV,V)$ 总能恢复 $(M,V)$。用条件独立性和熵的链式法则，}
+{Commutativity gives $\sum_i b_i(U_i+aZ_i)=M+aV$. The pair $(M+aV,V)$ determines $(M,V)$ even if $a$ is singular. Conditional independence and the chain rule give}
+\[
+ \begin{aligned}
+    \Phi(\cU)+\Phi(\cY)-\Phi(\cU+a\cY)
+       &=H(V\mid M+aV,\cC)\\
+       &\ge H(V\mid (U_i+aZ_i)_i,\cC)\\
+       &=\Phi(\cY^*).
+ \end{aligned}\tag{9}
+\]
+\both{第一步使用 $M,V$ 在给定 $\cC$ 后独立。第二步给出了每个 $U_i+aZ_i$，从它们能计算 $M+aV$。最后一步用到各组 $(Z_i,S_i,C_i,U_i+aZ_i)$ 彼此独立。对单个副本，链式法则给出 $h-h(\cY^*)=h(\cU+a\cY)-h(\cU)$。结合 (8)、(9) 得}
+{The first step uses independence of $M,V$ given $\cC$. The second reveals the individual $U_i+aZ_i$, which determine $M+aV$. The last equality uses independence across the tuples $(Z_i,S_i,C_i,U_i+aZ_i)$. For a single copy the chain rule gives $h-h(\cY^*)=h(\cU+a\cY)-h(\cU)$. Combining (8) and (9),}
+\[
+   \Phi(\cU+a\cY)-\Phi(\cU)
+                  \le K\big(h(\cU+a\cY)-h(\cU)\big)+\eps .\tag{10}
+\]
+
+\partnote{迭代}{Iteration}
+\both{在 $\cT_j$ 中从下标全为 1 的那一项开始。用 (10) 逐一加上另 $m^j-1$ 项，并用 $\Phi(\cT_j)=h(\cT_{j+1})$。由 (7)，令 $u_j=h(\cT_j)-h$，得到}
+{In $\cT_j$ start with the word consisting entirely of indices $1$. Add the other $m^j-1$ terms using (10). Since $\Phi(\cT_j)=h(\cT_{j+1})$, we obtain from (7), with $u_j=h(\cT_j)-h$,}
+\[
+      u_0=0,\qquad u_{j+1}\le\Phi(\cY)-h+K u_j+(m^j-1)\eps
+                                \le K u_j+E+m^j\eps .
+\]
+\both{用 $\sum_{i=0}^{J-1}K^i=J((1+1/J)^J-1)<2J$，得到 (6) 的第二式，引理 D 得证。}
+{Now $\sum_{i=0}^{J-1}K^i=J((1+1/J)^J-1)<2J$ gives (6) and proves Lemma D.}

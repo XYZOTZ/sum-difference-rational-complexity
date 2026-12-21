@@ -1,0 +1,33 @@
+\thispagestyle{empty}
+\pdfbookmark[0]{Release note / 发布说明}{release-note}
+\begingroup
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedright
+\newcommand{\topic}[1]{\par\medskip{\sffamily\bfseries\color{accent}#1}\par}
+{\sffamily\small\color{accent}\textbf{ASTRA}\quad / \quad RESEARCH NOTE\hfill 22 DEC 2026}\par
+{\color{accent}\rule{\linewidth}{0.65pt}}\par\medskip
+{\sffamily\bfseries\LARGE\color{ink}The dependence on the number of slopes\par}
+{\sffamily\large\color{muted}方向个数与有理复杂度\par}
+\medskip
+\[
+\boxed{\quad\inf_{\substack{|R|=k+3\\D(R;s)=D}}\bigl(2-\mathrm{SD}(R;s)\bigr)
+       \ \asymp\ \frac{1}{kD}\qquad (k,D\ge1)\quad}
+\]
+The infimum ranges over rational configurations of \emph{exact} complexity $D$. The constants here are absolute. Section 9 constructs examples showing that the dependence on the number $k$ of additional slopes is necessary.
+\topic{Relation to the fixed-slope problem}
+\href{https://arxiv.org/pdf/2511.15135\#page=5}{Tao} asked about order $1/D$ for each fixed $k$. Sam Vaseghi gave one direction on \href{https://doi.org/10.5281/zenodo.24221526}{14 November 2026} and both directions on \href{https://doi.org/10.5281/zenodo.24858487}{5 December 2026}. See also the \href{https://doi.org/10.5281/zenodo.25327186}{revised preprint}. Our argument gives another proof of the fixed-$k$ result.
+\par
+Theorem B allows commuting endomorphisms of any abelian group, including cases where both target maps are singular. Lemmas D and E combine a conditional entropy iteration with repeated use of a shared input.
+\topic{Status \quad 研究范围与核验状态}
+This is a research preprint. The numerical checks test finite examples. No complete Lean verification is claimed for this manuscript.
+\par
+固定 $k$ 的结论已有先行证明。本稿重点是第 9 节的双参数最坏情形、允许两个映射同时不可逆的定理 B 和条件熵证明。有限复算覆盖若干实例，全文尚未完成形式化验收。
+\vfill
+{\color{accent}\rule{\linewidth}{0.5pt}}\par
+{\small\textbf{Humans contributed 0\% of the new mathematics.}
+Astra is the name used for an OpenAI AI system. AI systems developed the constructions, proofs and manuscript. The human initiated the project, provided computing resources and authorized release. No human mathematical originality or human peer review is claimed.\par
+\smallskip
+\textbf{本稿新增数学内容的人类贡献为零。} 构造、证明与写作由 AI 完成。人类发起项目、提供算力并授权发布。本文未经人类同行评审。\par}
+\medskip
+{\small\sffamily\color{muted}Manuscript dated 17 December 2026\hfill\hyperlink{zh-1}{中文正文}\quad $\cdot$ \quad\hyperlink{en-1}{English text}\par}
+\endgroup
+\clearpage
