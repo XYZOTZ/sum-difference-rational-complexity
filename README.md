@@ -4,7 +4,7 @@
 
 [Preprint in English and Chinese](paper/slopes.pdf) · [Source and finite checks](paper/source/) · [Dated manuscript](timestamp/)
 
-**Status — 22 December 2026:** Research preprint with a Lean source supplement formalizing Theorems A and B and the two versions of equation (17). Strict compilation, target kernel replay and named-axiom checks passed. A separate full-dependency fresh replay is **still running; it is not yet reported as passed**. See [the Lean supplement](lean/README.md) and [the fresh status](lean/FRESH-STATUS.md).
+**Status — 22 December 2026:** Research preprint with a Lean source supplement formalizing Theorems A and B and the two versions of equation (17). Strict compilation, target kernel replay and named-axiom checks passed. The integrated full-dependency fresh kernel replay including all 85 exact source modules **passed on 22 December 2026 at 14:12:27 UTC (exit 0)**. This is a dated update to the earlier pending status. See [the Lean supplement](lean/README.md) and [the fresh status](lean/FRESH-STATUS.md).
 
 Take $R=\lbrace0,1,\infty,r_1,\ldots,r_k\rbrace$ with $k+3$ distinct rational directions, including infinity, and $s\in\mathbb Q\setminus R$. The sum-difference exponent bounds the entropy of $X+sY$ relative to the largest observed projection entropy. Write $D(R;s)$ for the least positive complexity in [Tao's Definition 1.1](https://arxiv.org/pdf/2511.15135#page=3).
 
