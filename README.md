@@ -4,7 +4,7 @@
 
 [Preprint in English and Chinese](paper/slopes.pdf) · [Source and finite checks](paper/source/) · [Dated manuscript](timestamp/)
 
-**Status** — Research preprint. No complete Lean verification is claimed.
+**Status — 22 December 2026:** Research preprint with a Lean source supplement formalizing Theorems A and B and the two versions of equation (17). Strict compilation, target kernel replay and named-axiom checks passed. A separate full-dependency fresh replay is **still running; it is not yet reported as passed**. See [the Lean supplement](lean/README.md) and [the fresh status](lean/FRESH-STATUS.md).
 
 Take $R=\lbrace0,1,\infty,r_1,\ldots,r_k\rbrace$ with $k+3$ distinct rational directions, including infinity, and $s\in\mathbb Q\setminus R$. The sum-difference exponent bounds the entropy of $X+sY$ relative to the largest observed projection entropy. Write $D(R;s)$ for the least positive complexity in [Tao's Definition 1.1](https://arxiv.org/pdf/2511.15135#page=3).
 
@@ -33,11 +33,11 @@ For related entropy inequalities see [Madiman and Kontoyiannis](https://arxiv.or
 
 ## Finite checks
 
-From `paper/source/` run `python3 -B rational_complexity.py` and `python3 -B commuting_maps.py`. They check finite instances using exact arithmetic. The general results depend on the written proofs.
+From `paper/source/` run `python3 -B rational_complexity.py` and `python3 -B commuting_maps.py`. They check finite instances using exact arithmetic. The finite checks do not prove the general theorems. The general statements are now represented and proved in the separate [Lean source supplement](lean/README.md), with the validation scope stated above.
 
 ## Authorship and review
 
-**No human mathematical originality is claimed.** The constructions, arguments, numerical checks and manuscript were produced by AI systems. Astra is an AI system name used to identify this work. The human initiator provided the research setting and computing resources and authorized dissemination. Earlier mathematical work is credited separately. No human verification or peer review is claimed.
+**Human contribution to the new mathematics was 0%. No human mathematical originality is claimed.** The constructions, arguments, numerical checks and manuscript were produced by AI systems. Astra is an AI system name used to identify this work. The human initiator provided the research setting and computing resources and authorized dissemination. Earlier mathematical work is credited separately. The human initiator states they did not contribute mathematical reasoning or understand the new proofs. No independent human verification or peer review is claimed. Astra is an AI research name; OpenAI has not published or endorsed this independent project.
 
 ## Evidence and files
 
