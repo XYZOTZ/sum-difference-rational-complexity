@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this exact archived version; see CONTRIBUTORS.md for AI attribution and scope."
+title: "How the sum-difference gap depends on the number of slopes"
+type: software
+authors:
+  - name: Astra
+    website: "https://github.com/AstraCrossing"
+repository-code: "https://github.com/XYZOTZ/sum-difference-rational-complexity"
+version: "0.2.1"
+license: Apache-2.0
+date-released: "2026-12-27"
+keywords:
+  - mathematics
+  - Lean
+  - formal verification
+  - AI research
